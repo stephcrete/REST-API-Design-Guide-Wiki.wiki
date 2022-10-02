@@ -1,6 +1,3 @@
-
-[_Footer.md](https://github.com/stephcrete/REST-API-Design-Guide-Wiki/files/9693552/_Footer.md)
-[_Sidebar.md](https://github.com/stephcrete/REST-API-Design-Guide-Wiki/files/9693553/_Sidebar.md)
 # About
 Welcome!
 
