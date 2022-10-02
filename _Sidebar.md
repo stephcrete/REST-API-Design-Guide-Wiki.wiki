@@ -1,6 +1,4 @@
 [[History]]
-[History.md](https://github.com/stephcrete/REST-API-Design-Guide-Wiki/files/9693555/History.md)
-
 
 ## REST
 [[REST]]
